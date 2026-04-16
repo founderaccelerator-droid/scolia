@@ -1,24 +1,21 @@
-# README
+# SCOLIA 
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+SCOLIA is a web platform built with Ruby on Rails.
 
-Things you may want to cover:
+##  Tech Stack
+- Ruby on Rails
+- PostgreSQL
+- Node.js
+- Git
 
-* Ruby version
+## ⚙️ Requirements
 
-* System dependencies
+- Ruby version: 3.x.x
+- Rails version: 7.x.x
+- PostgreSQL installed
+- Node.js installed
 
-* Configuration
+## 📦 Installation
 
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+```bash
+bundle install
